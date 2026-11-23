@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครชมรมเว็บ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>สมัครชมรมเว็บ</h1>
+        <p class="tagline">นักเรียนสายเว็บ ET32203</p>
+    </header>
+    
+    <nav>
+        <a href="index.html">โปรไฟล์</a>
+        <a href="register.html">สมัครชมรม</a>
+    </nav>
+
+    <main>
+        <form method="get">
+            <label  for="fullname">ชื่อ-นามสกุล:</label>
+            <input type="text" id="fullname" name="fullname" required>
+            <label for="email">อีเมล:</label>
+            <input type="email" id="email" name="email" required>
+            <input type="radio" id="m4" name="grade" value="m4" required>
+            <label for="m4">ชั้นม. 4</label>
+            <input type="radio" id="m5" name="grade" value="m5" required>
+            <label for="m5">ชั้นม. 5</label>
+
+            <label for="time">เวลาที่สะดวก:</label>
+            <select id="time" name="time">
+                <option value="mon">จันทร์ หลังเลิกเรียน</option>
+                <option value="wed">พุธ หลังเลิกเรียน</option>
+            </select>
+                
+            <label for="reason">ทำไมอยากเข้าชมรม:</label>
+            <textarea id="reason" name="reason" rows="4"></textarea>
+
+            <button type="submit">สมัคร</button>
+        </form>
+    </main>
+</body>
+
+<footer>
+    <p>ติดต่อฉัน: burin.panch@dome.tu.ac.th</p>
+</footer>   
+
+
+</html>
