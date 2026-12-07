@@ -1,0 +1,22 @@
+body {
+  font-family: sans-serif;
+  background: #f1f5f9;
+}
+.card {
+  max-width: 360px;
+  margin: 40px auto;
+  padding: 24px;
+  background: white;
+  border: 3px solid #1c7ed6;
+  border-radius: 12px;
+}
+.card button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.night {
+  background: #1e2a3a;
+  color: white;
+  border-color: #ff8c42;
+}
