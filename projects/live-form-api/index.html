@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+  <title>สมัครชมรม · Live Form + API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>สมัครชมรมออนไลน์</h1>
+    <p>ฝึก Live Validation และดึงข้อมูลด้วย fetch</p>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>ฟอร์มสมัครชมรม</h2>
+      <form id="club-form" novalidate>
+        <label for="nickname">ชื่อเล่น</label>
+        <input id="nickname" type="text"
+          placeholder="เช่น ต้นกล้า">
+        <p id="nickname-error" class="error-msg"></p>
+
+        <label for="email">อีเมล</label>
+        <input id="email" type="email"
+          placeholder="เช่น tonkla@example.com">
+        <p id="email-error" class="error-msg"></p>
+        
+        <label for="club">ชมรม</label>
+        <select id="club">
+          <option value="">-- เลือกชมรม --</option>
+          <option>ชมรมหุ่นยนต์</option>
+          <option>ชมรมดนตรีไทย</option>
+          <option>ชมรมบอร์ดเกม</option>
+        </select>
+        <p id="club-error" class="error-msg"></p>
+
+        <label for="bio">แนะนำตัว</label>
+        <textarea id="bio" rows="3"></textarea>
+        <p id="bio-count" class="counter">0/100</p>
+        <p id="bio-error" class="error-msg"></p>
+
+        <button type="submit">สมัคร</button>
+      </form>
+      <p id="result" class="success"></p>
+    </section>
+
+     <section class="panel">
+      <h2>สมาชิกตัวอย่างจาก API</h2>
+      <p class="note">ข้อมูลสมมติจาก JSONPlaceholder</p>
+      <button id="reload" type="button">
+        โหลดอีกครั้ง
+      </button>
+      <p class="status"></p>
+      <div id="user-list" class="cards"></div>
+    </section>
+  </main>
+
+  <script src="form.js"></script>
+  <script src="api.js"></script>
+</body>
+</html>

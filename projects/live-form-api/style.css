@@ -1,0 +1,114 @@
+/* ===== ส่วนที่ไม่มีในรูป: เติมให้ใกล้ตัวอย่าง ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Sarabun", "Tahoma", sans-serif;
+  color: #1F2D3D;
+  background: #F4F8FB;
+}
+
+.top {
+  padding: 24px 16px;
+  text-align: center;
+  color: white;
+  background: #1B6CA8;
+}
+.top h1 { margin: 0 0 4px; }
+.top p { margin: 0; }
+
+.panel {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.panel h2 { margin-top: 0; }
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+button {
+  margin-top: 12px;
+  padding: 8px 18px;
+  font: inherit;
+  color: white;
+  background: #E8743B;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover { background: #C95F2A; }
+/* ===== จบส่วนที่เติม ===== */
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  font: inherit;
+  border: 2px solid #C5D3DF;
+  border-radius: 8px;
+}
+
+.is-valid { border-color: #2E9E5B; }
+.is-invalid { border-color: #D64545; }
+
+.error-msg {
+  color: #D64545;
+  font-size: 0.85rem;
+  margin: 4px 0 0;
+  min-height: 1em;
+}
+
+.counter {
+  color: #52606D;
+  font-size: 0.85rem;
+  text-align: right;
+  margin: 4px 0 0;
+}
+.success {
+  color: #2E9E5B;
+  font-weight: bold;
+}
+
+.status { color: #1B6CA8; font-weight: bold; }
+.note { color: #52606D; font-size: 0.85rem; }
+
+.cards {
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  border: 2px solid #C5D3DF;
+  border-radius: 10px;
+  padding: 12px;
+  overflow-wrap: anywhere;
+}
+
+.card h3 { margin: 0 0 6px; color: #1B6CA8; }
+.card p { margin: 2px 0; }
+
+.highlight {
+  border-color: #E8743B;
+  background: #FFF4EC;
+}
+.layout {
+  display: grid;
+  gap: 16px;
+  padding: 16px;
+}
+@media (min-width: 768px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 1280px) {
+  .layout {
+    grid-template-columns: 1fr 1fr;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
